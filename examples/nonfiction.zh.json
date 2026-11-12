@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "adapter": "nonfiction",
+  "language": "zh",
+  "state": {"version": 1, "session_id": "meeting-zh", "feeling": "anger", "axes": {"arousal": 80, "valence": -45, "tension": 70}},
+  "fact_policy": {"mode": "preserve", "source_id": "synthetic-meeting"},
+  "facts": {"meeting.time": "09:00", "meeting.room": "雪松室", "meeting.attendees": ["阿达", "博"], "meeting.decision": "先做小型原型，再选择供应商", "meeting.open_question": "原型成本尚未估算"}
+}

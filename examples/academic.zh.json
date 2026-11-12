@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "adapter": "academic",
+  "language": "zh",
+  "state": {"session_id": "paper-zh", "feeling": "skeptical", "axes": {"curiosity": 75, "tension": 65, "valence": -30}},
+  "fact_policy": {"mode": "preserve", "source_id": "original-toy-premises"},
+  "facts": {"model.equation": "$y=ax$", "model.assumption": "假设响应为线性", "model.condition": "在所声明的定义域上系数 a 为常数", "model.evidence": "仅为代数演示，未提供实验数据或外部引用", "model.uncertainty": "线性区间外的适用性尚未确立"}
+}

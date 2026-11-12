@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "adapter": "fiction",
+  "language": "zh",
+  "state": {"session_id": "branch-demo", "feeling": "bitterness", "axes": {"valence": -50, "tension": 55}},
+  "fact_policy": {"mode": "branch", "source_id": "synthetic-meeting", "branch_id": "meeting-alt-1", "scope": "fiction", "output_label": "虚构分支 / FICTIONAL BRANCH meeting-alt-1", "allowed_fields": ["meeting.time"], "locked_fields": ["meeting.decision"]},
+  "facts": {"meeting.time": "09:00", "meeting.room": "雪松室", "meeting.decision": "先做小型原型，再选择供应商"}
+}

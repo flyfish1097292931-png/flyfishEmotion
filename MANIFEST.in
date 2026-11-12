@@ -1,0 +1,4 @@
+include README.md QUICKSTART.zh-CN.md LICENSE
+recursive-include flyfishemotion/portable *.md
+recursive-include examples *.json *.py *.txt
+recursive-include tests *.py

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "adapter": "academic",
+  "language": "en",
+  "state": {"session_id": "paper-en", "feeling": "anxiety", "axes": {"arousal": 65, "valence": -40, "tension": 85, "curiosity": 70}},
+  "fact_policy": {"mode": "preserve", "source_id": "original-toy-premises"},
+  "facts": {"model.equation": "$y=ax$", "model.assumption": "The response is assumed linear", "model.condition": "The coefficient a is constant over the stated domain", "model.evidence": "Illustrative algebra only; no experimental data or external citations supplied", "model.uncertainty": "Applicability outside the linear regime is not established"}
+}

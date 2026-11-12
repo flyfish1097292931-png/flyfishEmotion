@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "adapter": "fiction",
+  "language": "en",
+  "state": {"session_id": "story-en", "feeling": "grief", "axes": {"arousal": 20, "valence": -65, "obsession": 65}},
+  "fact_policy": {"mode": "subjective", "source_id": "synthetic-meeting"},
+  "facts": {"meeting.time": "09:00", "meeting.room": "Cedar", "meeting.attendees": ["Ada", "Bo"], "meeting.decision": "Run a small prototype before selecting a vendor"}
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flyfishEmotion"
+version = "0.1.0"
+description = "Portable bilingual emotional decision-bias controls for agent writing"
+license = {file = "LICENSE"}
+authors = [{name = "Feiyu Deng"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+classifiers = ["Development Status :: 2 - Pre-Alpha", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+flyfishemotion = "flyfishemotion.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["flyfishemotion*"]
+
+[tool.setuptools.package-data]
+flyfishemotion = ["portable/*.md"]

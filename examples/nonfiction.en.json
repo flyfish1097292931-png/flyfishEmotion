@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "adapter": "nonfiction",
+  "language": "en",
+  "state": {"version": 1, "session_id": "meeting-en", "feeling": "warm", "axes": {"empathy": 80, "valence": 35}},
+  "fact_policy": {"mode": "preserve", "source_id": "synthetic-meeting"},
+  "facts": {"meeting.time": "09:00", "meeting.room": "Cedar", "meeting.attendees": ["Ada", "Bo"], "meeting.decision": "Run a small prototype before selecting a vendor", "meeting.open_question": "Prototype cost is not yet estimated"}
+}

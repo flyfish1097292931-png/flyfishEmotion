@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+.preview/
+.ci-venv/
+.env
+.env.*
+.DS_Store
+*-controls*.txt
+state.json
+next-state.json
+branch-artifact.json
