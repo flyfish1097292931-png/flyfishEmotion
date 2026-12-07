@@ -60,6 +60,8 @@
 
 - preserve：世界事实固定，拒绝世界补丁；
 - subjective：世界事实固定，只在单独的 beliefs 中改变有归属视角的信念；
-- branch：须显式 source_id、不同于来源的 branch_id、范围 scope（fiction/counterfactual/toy-model）、非空 allowed_fields 字段 ID 列表和可见 output_label。拒绝白名单与锁定字段交叠、未知/越界字段、缺少范围或标签。保持原始来源不变。字段 ID 是扁平键，不是路径；替换整个字段值。
+- branch：请显式填写实际来源的 `source_id`。须指定不同于来源的 `branch_id`、分支范围 `scope`（fiction/counterfactual/toy-model）、非空 `allowed_fields` 列表和可见的 `output_label`。白名单与锁定字段不能交叠；拒绝修改未知或越界字段。保持原始来源不变。字段 ID 是扁平键，不是路径；替换整个字段值。
+
+如果其他分支设置均有效而省略了 `source_id`，Python 运行时会在结果中记下 `"source_id": "main"`，不会推断或核实事实来自哪里。显式传入空的 `source_id` 会被拒绝。
 
 运行时 apply_fact_patch 只验证结构化拟议补丁，并作用于深拷贝；不提取、不认证、也不能强制模型自由文本忠实于事实。模型输出、引文、引用和分支标签仍需宿主或人工核查。提示和模式字段不是沙箱；同步回调保留宿主环境权限。不自动写文件、不联网、不调用工具、不写记忆，高情绪不自行升级任何权限。

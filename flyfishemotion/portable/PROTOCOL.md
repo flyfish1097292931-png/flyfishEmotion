@@ -59,6 +59,8 @@ For academic use these lenses concern problem framing, unanswered questions, con
 
 - preserve: world facts fixed, no world patch;
 - subjective: world facts fixed, separate beliefs attributed to a named viewpoint;
-- branch: explicit source_id, branch_id distinct from source, scope in fiction/counterfactual/toy-model, nonempty allowed field-ID list and output_label. Reject allowed/locked overlap, unknown or out-of-scope IDs and missing metadata. Label any output and keep the source intact. Allowed fields are flat IDs, not JSON paths; entire field values are replaced.
+- branch: pass the actual `source_id` explicitly. Provide a distinct `branch_id`, a `scope` of fiction/counterfactual/toy-model, a nonempty `allowed_fields` list and an `output_label`. Reject allowed/locked overlap and unknown or out-of-scope IDs. Label any output and keep the source intact. Allowed fields are flat IDs, not JSON paths; entire field values are replaced.
+
+If you omit `source_id` from an otherwise valid branch, the Python runtime records `"source_id": "main"` in the artifact. It does not infer or verify where the facts came from. An empty `source_id` is rejected.
 
 The runtime's `apply_fact_patch` validates a structured proposed patch and applies it to a deep copy. It does not extract, certify or enforce facts in free-form model output. Humans/host validators must review factual output, quotations, citations and branch labels. A prompt is not a sandbox; the synchronous callback retains its own ambient authority. No automatic writes, networking, tools, memories or emotion-triggered permission escalation.
