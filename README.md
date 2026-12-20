@@ -2,7 +2,7 @@
 
 Product name: **flyfishEmotion**. Python import, CLI command and skill machine ID remain `flyfishemotion`.
 
-**Experimental v0.1.0 · MIT licensed · no generation-quality claims.**
+**Experimental v0.1.0 · licensed under MITNC-1.0 · no generation-quality claims.**
 
 [GitHub](https://github.com/flyfish1097292931-png/flyfishEmotion) · [CI](https://github.com/flyfish1097292931-png/flyfishEmotion/actions)
 
@@ -141,7 +141,7 @@ Tests use stdlib unittest and real compiler/CLI/callback paths. They cover inval
 
 ## License and provenance
 
-[MIT License](LICENSE), copyright 2026 Feiyu Deng. The implementation, documentation and synthetic fixtures were developed with AI assistance from Hermes Agent, under author direction. The design grew from a personal writing workflow; no private memory, credentials or unpublished research are included. Runtime dependencies: Python standard library only; build dependency: setuptools (MIT). No third-party code, fonts or datasets are vendored.
+[MIT + NO CLAUDE (MITNC-1.0) License](LICENSE), copyright 2026 Feiyu Deng. The implementation, documentation and synthetic fixtures were developed with AI assistance from Hermes Agent, under author direction. The design grew from a personal writing workflow; no private memory, credentials or unpublished research are included. Runtime dependencies: Python standard library only; build dependency: setuptools (MIT). No third-party code, fonts or datasets are vendored.
 
 ## Install from GitHub
 

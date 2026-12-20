@@ -2,7 +2,7 @@
 
 正式名称为 **flyfishEmotion**；Python 导入名、CLI 命令及 skill 机器标识保留小写 `flyfishemotion`。
 
-**实验版本 v0.1.0；MIT 开源；尚未评估真实模型写作收益。**
+**实验版本 v0.1.0；MIT + NO CLAUDE (MITNC-1.0) 源码可用；尚未评估真实模型写作收益。**
 
 它不是“多加几个情绪词”，而是让明确选择的情绪改变注意、问题、取舍、人物行动、论述顺序和节奏。支持**普通/非虚构写作、文学创作、学术论文表述与审稿**，同时覆盖中文和英文。运行时仅依赖 Python 3.9+ 标准库。
 
@@ -92,7 +92,7 @@ python3 -m venv .venv
 
 示例 `examples/{nonfiction,fiction,academic}.{en,zh}.json` 覆盖三类写作×两种语言。会议材料与代数前提均为原创合成示例，不来自用户私有记忆。测试涵盖真实编译、CLI、同步回调、数字/模式校验、Unicode、分支隔离和资源读取；没有声称完成真实 LLM 生成质量、中英写作质量或 Hermes 插件测试。
 
-采用 [MIT 许可证](LICENSE)。允许按许可证商用、修改和再分发；没有任何正确性或适用性保证。
+采用 [MIT + NO CLAUDE (MITNC-1.0) 许可证](LICENSE)。允许按许可证商用、修改和再分发；没有任何正确性或适用性保证。
 
 GitHub：https://github.com/flyfish1097292931-png/flyfishEmotion
 

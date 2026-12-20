@@ -6,7 +6,7 @@ version: 0.1.0
 
 # flyfishEmotion
 
-Experimental v0.1.0, MIT licensed. Installing or enabling this skill in a host remains an explicit host-owner decision; publication does not grant execution or tool authority.
+Experimental v0.1.0, licensed under MITNC-1.0. Installing or enabling this skill in a host remains an explicit host-owner decision; publication does not grant execution or tool authority.
 
 ## Portable agent use (no Python required)
 
