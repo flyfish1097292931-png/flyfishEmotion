@@ -18,6 +18,16 @@ class InstalledSmoke(unittest.TestCase):
         self.assertIn('Strong voice is not strong evidence', fm.resource_text('PROTOCOL.md'))
         self.assertIn('不确定性', fm.resource_text('PROTOCOL.zh-CN.md'))
 
+    def test_protocols_show_default_source_recorded_in_branch_artifact(self):
+        from flyfishemotion import FactPolicy, apply_fact_patch, resource_text
+        policy = FactPolicy(mode='branch', branch_id='alt', scope='fiction',
+                            output_label='ALT', allowed_fields=('x',))
+        artifact = apply_fact_patch({'x': 1}, {'x': 2}, policy)
+        source_field = f'"source_id": "{artifact["source_id"]}"'
+        for name in ('PROTOCOL.md', 'PROTOCOL.zh-CN.md'):
+            with self.subTest(resource=name):
+                self.assertIn(source_field, resource_text(name))
+
     def test_installed_bilingual_compile_and_callback(self):
         from flyfishemotion import Config, compile_prompt, preset, run
         for domain in ('nonfiction', 'fiction', 'academic'):
